@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMAGE GALLERY</title>
+    <style>
+        h1{
+            color: black;
+            text-align: center;
+        }
+        .gallery{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            padding: 20px;
+        }
+        .gallery img{
+            width: 200px;
+            height: 200px;
+            border-radius: 10px;
+        }
+        .gallery img:hover{
+            transform: scale(1.25) rotate(5deg);
+            transition-duration: 1s;
+        }
+    </style>
+</head>
+<body>
+    <h1>Explore the World</h1>
+    <div class="gallery">
+        <img src="hp1.jpg" alt="image 1">
+        <img src="hp2.jpg" alt="image 2">
+        <img src="hp3.jpg" alt="image 3">
+        <img src="gallery1.avif" alt="image 4">
+        <img src="gallery2.jpg" alt="image 5">
+        <img src="gallery3.jpeg" alt="image 6">
+        <img src="gallery4.jpg" alt="image 7">
+        <img src="gallery5.jpg" alt="image 8">
+        <img src="gallery6.jpeg" alt="image 9">
+    </div>
+</body>
+</html>
